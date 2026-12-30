@@ -1,1 +1,0 @@
-export{t as COZ,n as DOYGUN,r as GOK,i as GUR,a as canliKur}from"./canli-uUO6KxQq.js";
