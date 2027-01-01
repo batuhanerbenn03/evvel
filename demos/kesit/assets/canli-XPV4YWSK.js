@@ -1,0 +1,1 @@
+export{t as COZ,n as DOYGUN,r as GOK,i as GUR,a as canliKur,o as doygunBagla,s as yaprakIsigi}from"./canli-DcU_O8_f.js";
